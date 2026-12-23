@@ -1,4 +1,4 @@
-package com.system.batch.sy_batch_system.chatp02;
+package com.system.batch.sy_batch_system.chap02;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.batch.core.job.Job;
@@ -47,6 +47,10 @@ public class CafeJobConfig {
                 .build();
     }
 
+    /*
+    * 그런데 만약 트랜잭션을 구분해야 할 필요가 없는 경우에는?
+    * transactionManager 대신에 new ResourcelessTransactionManager()를 사용하면 된다!
+    * */
 
     @Bean
     public Step makeCoffeeStep() {
